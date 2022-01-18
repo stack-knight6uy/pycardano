@@ -38,4 +38,3 @@ vk_witnesses = [VerificationKeyWitness(vk, signature)]
 
 # Create final signed transaction
 signed_tx = Transaction(tx_body, TransactionWitnessSet(vkey_witnesses=vk_witnesses))
-
