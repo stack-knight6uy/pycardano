@@ -1,4 +1,4 @@
-pycardano.serialization module
+pycardano.serialization
 ==============================
 
 .. automodule:: pycardano.serialization
