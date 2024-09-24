@@ -10,6 +10,7 @@ services:
 
   cardano-node:
     image: ghcr.io/intersectmbo/cardano-node:${CARDANO_NODE_VERSION:-8.9.2}
+    platform: linux/amd64
     entrypoint: bash
     environment:
       NETWORK: "${NETWORK:-local-alonzo}"
@@ -35,6 +36,7 @@ services:
 
   cardano-pool:
     image: ghcr.io/intersectmbo/cardano-node:${CARDANO_NODE_VERSION:-8.9.2}
+    platform: linux/amd64
     entrypoint: bash
     environment:
       NETWORK: "${NETWORK:-local-alonzo}"
@@ -55,6 +57,7 @@ services:
 
   ogmios:
     image: cardanosolutions/ogmios:v6.2.0
+    platform: linux/amd64
     environment:
       NETWORK: "${NETWORK:-local-alonzo}"
 
@@ -76,6 +79,7 @@ services:
 
   kupo:
     image: cardanosolutions/kupo:v2.4.0
+    platform: linux/amd64
     environment:
       NETWORK: "${NETWORK:-local}"
 
