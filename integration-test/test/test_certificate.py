@@ -25,7 +25,7 @@ class TestDelegation(TestBase):
             builder = TransactionBuilder(self.chain_context)
 
             builder.add_input_address(giver_address)
-            builder.add_output(TransactionOutput(address, 440000000000))
+            builder.add_output(TransactionOutput(address, 44000000000))
 
             signed_tx = builder.build_and_sign([self.payment_skey], giver_address)
 
